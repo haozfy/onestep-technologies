@@ -1,73 +1,272 @@
-import { Badge, Card } from "../../components/ui";
+import Link from "next/link";
+
+const manufacturingPriorities = [
+  {
+    number: "01",
+    title: "Batch consistency",
+    desc: "Defined formulation and production parameters, with emphasis on reproducible analytical performance across manufacturing batches.",
+  },
+  {
+    number: "02",
+    title: "Scalable production",
+    desc: "A manufacturing strategy structured around controlled scale-up and commercial volume requirements.",
+  },
+  {
+    number: "03",
+    title: "Storage & distribution",
+    desc: "Packaging, storage, and distribution requirements aligned with reagent stability and instrument deployment.",
+  },
+];
+
+const manufacturingSteps = [
+  {
+    number: "01",
+    title: "Raw materials",
+    desc: "Material selection and quality specifications.",
+  },
+  {
+    number: "02",
+    title: "Controlled production",
+    desc: "Defined formulation and processing parameters.",
+  },
+  {
+    number: "03",
+    title: "Quality control",
+    desc: "Batch qualification and analytical performance testing.",
+  },
+  {
+    number: "04",
+    title: "Commercial supply",
+    desc: "Packaging, distribution, and instrument integration.",
+  },
+];
+
+const commercialModels = [
+  {
+    title: "Reagent Supply",
+    desc: "Commercial reagent supply arrangements for instrument manufacturers and OEM partners.",
+  },
+  {
+    title: "Licensed Manufacturing",
+    desc: "Technology licensing and manufacturing arrangements under agreed intellectual property and quality requirements.",
+  },
+  {
+    title: "Manufacturing Partnerships",
+    desc: "Collaborative production and scale-up programs aligned with partner requirements and commercial demand.",
+  },
+];
+
+const primaryButton =
+  "inline-flex items-center justify-center rounded-lg bg-[#123E63] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0D2E4A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
+
+const secondaryButton =
+  "inline-flex items-center justify-center rounded-lg border border-[#123E63] bg-white px-5 py-3 text-sm font-medium text-[#123E63] transition-colors hover:bg-[#F4F7FA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
 
 export default function ManufacturingPage() {
   return (
-    <div className="space-y-12 bg-white text-zinc-900">
-      <section>
-        <div className="flex flex-wrap items-center gap-2">
-          <Badge>Manufacturing</Badge>
-          <Badge>Scalable Production</Badge>
-          <Badge>Commercial Supply Readiness</Badge>
-        </div>
+    <div className="space-y-16 bg-white text-slate-800 md:space-y-20">
 
-        <h1 className="mt-4 text-3xl font-semibold tracking-tight text-zinc-950">
-          Manufacturing readiness for practical reagent supply
+      {/* 01 — Manufacturing introduction */}
+      <section>
+
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
+          Manufacturing · Commercial Supply
+        </p>
+
+        <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-tight tracking-tight text-[#123E63] md:text-5xl">
+          Reagent manufacturing and commercial supply
         </h1>
 
-        <p className="mt-3 max-w-3xl text-base leading-7 text-zinc-700">
-          OneStep Technologies is developing stabilized chromogenic reagent systems
-          with commercial production in mind. The manufacturing direction is intended
-          to support repeatable batch quality, scalable output, and practical supply
-          for automated water-analysis applications.
+        <p className="mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
+          OneStep Technologies is advancing stabilized chromogenic reagent
+          chemistry toward commercial production for automated water-analysis
+          systems.
         </p>
 
-        <p className="mt-3 max-w-3xl text-base leading-7 text-zinc-700">
-          This is important because a useful reagent platform must work not only in
-          analytical testing, but also in production, packaging, distribution, and
-          long-term field deployment.
+        <p className="mt-3 max-w-3xl text-base leading-7 text-slate-600">
+          Our manufacturing strategy prioritizes batch consistency, controlled
+          scale-up, quality assurance, and reliable supply for instrument
+          manufacturers and commercial partners.
         </p>
+
+        <div className="mt-7 flex flex-wrap gap-3">
+
+          <a
+            href="mailto:zhang@onestep-technologies.com"
+            className={primaryButton}
+          >
+            Discuss Manufacturing Partnerships
+          </a>
+
+          <Link
+            href="/platform"
+            className={secondaryButton}
+          >
+            Technology Platform
+          </Link>
+
+        </div>
+
       </section>
 
-      <section className="grid gap-6 md:grid-cols-3">
-        <Card
-          title="Built for scale"
-          desc="The manufacturing direction is intended to support scale-up from early production to larger commercial supply."
-        />
-        <Card
-          title="Built for consistency"
-          desc="The platform is being developed with repeatable batch performance and practical production reliability in mind."
-        />
-        <Card
-          title="Built for supply"
-          desc="The long-term objective is a reagent platform that can support real-world commercial distribution and instrument deployment."
-        />
+      {/* 02 — Manufacturing priorities */}
+      <section aria-labelledby="manufacturing-heading">
+
+        <h2
+          id="manufacturing-heading"
+          className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
+        >
+          Manufacturing Priorities
+        </h2>
+
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
+
+          {manufacturingPriorities.map((item) => (
+            <article
+              key={item.title}
+              className="rounded-xl border border-[#DCE5ED] bg-[#F4F7FA] p-6"
+            >
+
+              <div className="text-xs font-medium tracking-wider text-slate-500">
+                {item.number}
+              </div>
+
+              <h3 className="mt-3 text-xl font-semibold text-[#123E63]">
+                {item.title}
+              </h3>
+
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                {item.desc}
+              </p>
+
+            </article>
+          ))}
+
+        </div>
+
       </section>
 
-      <section className="grid gap-6 md:grid-cols-2">
-        <Card
-          title="Why this matters"
-          desc="For instrument companies and commercial partners, chemistry alone is not enough. A reagent platform must also be manufacturable, stable in supply, and suitable for deployment beyond the laboratory."
-        />
-        <Card
-          title="Commercial relevance"
-          desc="The manufacturing strategy is aligned with the practical requirements of OEM integration, scale-up, and long-term product support."
-        />
+      {/* 03 — Production framework */}
+      <section className="overflow-hidden rounded-2xl bg-[#123E63] px-6 py-8 text-white md:px-10 md:py-10">
+
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/80">
+          Production Framework
+        </p>
+
+        <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white md:text-3xl">
+          From reagent formulation to commercial supply
+        </h2>
+
+        <p className="mt-4 max-w-3xl text-base leading-7 text-white/90">
+          The planned production framework connects material specifications,
+          controlled processing, analytical quality control, and commercial
+          distribution.
+        </p>
+
+        <div className="mt-8 grid gap-6 border-t border-white/25 pt-6 sm:grid-cols-2 md:grid-cols-4">
+
+          {manufacturingSteps.map((item) => (
+            <div key={item.number}>
+
+              <div className="text-xs font-medium tracking-wider text-white/75">
+                {item.number}
+              </div>
+
+              <h3 className="mt-2 text-base font-semibold text-white">
+                {item.title}
+              </h3>
+
+              <p className="mt-2 text-sm leading-6 text-white/85">
+                {item.desc}
+              </p>
+
+            </div>
+          ))}
+
+        </div>
+
       </section>
 
-      <section className="grid gap-6 md:grid-cols-3">
-        <Card
-          title="Repeatable production"
-          desc="The platform is being developed with emphasis on reproducibility across production batches."
-        />
-        <Card
-          title="Operational practicality"
-          desc="Manufacturing considerations are tied directly to packaging, handling, and field usability."
-        />
-        <Card
-          title="Future-ready supply"
-          desc="The goal is a production path that can support broader market deployment as the platform advances."
-        />
+      {/* 04 — Commercial manufacturing models */}
+      <section aria-labelledby="commercial-heading">
+
+        <h2
+          id="commercial-heading"
+          className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
+        >
+          Commercial Manufacturing Models
+        </h2>
+
+        <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
+          Potential commercial arrangements include direct reagent supply,
+          licensed manufacturing, and collaborative production programs,
+          depending on partner requirements and commercial scale.
+        </p>
+
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
+
+          {commercialModels.map((item) => (
+            <article
+              key={item.title}
+              className="rounded-xl border border-[#DCE5ED] bg-white p-6"
+            >
+
+              <h3 className="text-lg font-semibold text-[#123E63]">
+                {item.title}
+              </h3>
+
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                {item.desc}
+              </p>
+
+            </article>
+          ))}
+
+        </div>
+
       </section>
+
+      {/* 05 — Partnership inquiries */}
+      <section className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10">
+
+        <div className="grid gap-6 md:grid-cols-12 md:items-center">
+
+          <div className="md:col-span-8">
+
+            <h2 className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
+              Industrial & OEM Partnerships
+            </h2>
+
+            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
+              OneStep Technologies welcomes discussions on production
+              qualification, commercial reagent supply, technology licensing,
+              and manufacturing collaboration.
+            </p>
+
+          </div>
+
+          <div className="flex flex-col items-start gap-3 md:col-span-4 md:items-end">
+
+            <a
+              href="mailto:zhang@onestep-technologies.com"
+              className={primaryButton}
+            >
+              Contact OneStep
+            </a>
+
+            <Link
+              href="/resources"
+              className={secondaryButton}
+            >
+              Technical Resources
+            </Link>
+
+          </div>
+
+        </div>
+
+      </section>
+
     </div>
   );
 }
