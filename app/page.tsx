@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 const patentGroups = [
@@ -72,9 +71,9 @@ export default function Home() {
     <div className="space-y-16 bg-white text-slate-800 md:space-y-20">
 
       {/* 01 — Corporate introduction */}
-      <section className="grid gap-8 md:grid-cols-12 md:items-center md:gap-10">
+      <section>
 
-        <div className="md:col-span-8">
+        <div className="max-w-4xl">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
             Water Analytics · Reagent Technology
           </p>
@@ -110,34 +109,6 @@ export default function Home() {
             </Link>
           </div>
         </div>
-
-        {/* NVIDIA Inception */}
-        <Link
-          href="/news/nvidia-inception"
-          aria-label="Read about OneStep Technologies joining NVIDIA Inception"
-          className="group block rounded-xl border border-[#DCE5ED] bg-white p-5 transition-colors hover:border-[#123E63] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63] md:col-span-4"
-        >
-          <Image
-            src="/images/onestep.png"
-            alt="OneStep Technologies and NVIDIA Inception Program"
-            width={1200}
-            height={600}
-            sizes="(max-width: 767px) 100vw, 33vw"
-            className="h-auto w-full object-contain"
-            priority
-          />
-
-          <div className="mt-4 flex items-center justify-between gap-3 border-t border-[#DCE5ED] pt-3 text-sm font-medium text-[#123E63]">
-            <span>About NVIDIA Inception</span>
-
-            <span
-              aria-hidden="true"
-              className="transition-transform group-hover:translate-x-1"
-            >
-              →
-            </span>
-          </div>
-        </Link>
 
       </section>
 
