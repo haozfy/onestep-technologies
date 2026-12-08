@@ -44,14 +44,12 @@ const productionFramework = [
   },
 ];
 
-const primaryButton =
-  "inline-flex items-center justify-center rounded-lg bg-[#123E63] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0D2E4A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
-
 export default function ManufacturingPage() {
   return (
     <div className="space-y-16 bg-white text-slate-800 md:space-y-20">
 
       {/* 01 — Introduction */}
+
       <section aria-labelledby="manufacturing-heading">
 
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
@@ -72,6 +70,7 @@ export default function ManufacturingPage() {
       </section>
 
       {/* 02 — Commercial Models */}
+
       <section aria-labelledby="commercial-models-heading">
 
         <h2
@@ -105,6 +104,7 @@ export default function ManufacturingPage() {
       </section>
 
       {/* 03 — Production Framework */}
+
       <section
         aria-labelledby="production-framework-heading"
         className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10"
@@ -148,18 +148,6 @@ export default function ManufacturingPage() {
         </div>
 
       </section>
-
-      {/* 04 — Contact */}
-      <div className="border-t border-[#DCE5ED] pt-8">
-
-        <a
-          href="mailto:zhang@onestep-technologies.com"
-          className={primaryButton}
-        >
-          Contact OneStep
-        </a>
-
-      </div>
 
     </div>
   );

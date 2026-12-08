@@ -1,12 +1,3 @@
-import Link from "next/link";
-
-const applications = [
-  "Small and remote drinking-water systems",
-  "Water reuse and decentralized treatment systems",
-  "Building-scale water systems",
-  "Industrial water and recirculation systems",
-  "Emergency and mobile water-treatment units",
-];
 
 const developmentStatus = [
   {
@@ -23,169 +14,93 @@ const developmentStatus = [
   },
 ];
 
-const technologyHighlights = [
-  {
-    value: "Up to 24 months",
-    title: "Reagent stability",
-    desc: "Room-temperature reagent stability under sealed storage conditions.",
-  },
-  {
-    value: "Single reagent",
-    title: "Stabilized chemistry",
-    desc: "TMB-derived chromogenic chemistry with simplified reagent handling.",
-  },
-  {
-    value: "One reading",
-    title: "Time-gated optical detection",
-    desc: "Quantitation from one absorbance reading at a predefined measurement time.",
-  },
-];
-
 const systemArchitecture = [
   {
     number: "01",
-    title: "Sample handling",
-    desc: "Controlled sample delivery and fluidics.",
+    title: "Sample Handling",
+    description:
+      "Sample delivery and fluidic control.",
   },
   {
     number: "02",
-    title: "Reagent chemistry",
-    desc: "Stabilized single-reagent analytical reaction.",
+    title: "Reagent Delivery",
+    description:
+      "Controlled reagent dosing and reaction timing.",
   },
   {
     number: "03",
-    title: "Optical detection",
-    desc: "Predefined-time absorbance measurement.",
+    title: "Optical Detection",
+    description:
+      "Flow-cell absorbance measurement.",
   },
   {
     number: "04",
-    title: "Digital output",
-    desc: "Embedded control and machine-readable chlorine data.",
+    title: "Embedded Control",
+    description:
+      "Measurement cycle control and digital data output.",
   },
 ];
 
-const primaryButton =
-  "inline-flex items-center justify-center rounded-lg bg-[#123E63] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0D2E4A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
-
-const secondaryButton =
-  "inline-flex items-center justify-center rounded-lg border border-[#123E63] bg-white px-5 py-3 text-sm font-medium text-[#123E63] transition-colors hover:bg-[#F4F7FA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
+const applications = [
+  "Reverse osmosis membrane protection",
+  "Drinking-water systems",
+  "Water reuse",
+  "Industrial water systems",
+  "Decentralized water treatment",
+  "Remote and mobile water-treatment systems",
+];
 
 export default function ChlorineMonitorPage() {
   return (
     <div className="space-y-16 bg-white text-slate-800 md:space-y-20">
 
-      {/* 01 — Product introduction */}
-      <section className="grid gap-8 md:grid-cols-12 md:items-center md:gap-10">
+      {/* 01 — Introduction */}
 
-        <div className="md:col-span-8">
+      <section aria-labelledby="monitor-heading">
 
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
-            Online Water Monitoring
-          </p>
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
+          Product Development
+        </p>
 
-          <h1 className="mt-4 max-w-3xl text-4xl font-semibold leading-tight tracking-tight text-[#123E63] md:text-5xl">
-            Online free chlorine monitor
-          </h1>
+        <h1
+          id="monitor-heading"
+          className="mt-4 max-w-4xl text-4xl font-semibold leading-tight tracking-tight text-[#123E63] md:text-5xl"
+        >
+          Online free chlorine monitor
+        </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-            OneStep Technologies is developing an online free chlorine
-            monitor based on stabilized single-reagent chemistry and
-            time-gated optical detection.
-          </p>
-
-          <p className="mt-3 max-w-3xl text-base leading-7 text-slate-600">
-            The monitor targets water systems where automated chlorine
-            measurement, simplified reagent handling, and lower routine
-            maintenance are operational priorities.
-          </p>
-
-          <div className="mt-7 flex flex-wrap gap-3">
-
-            <a
-              href="mailto:zhang@onestep-technologies.com"
-              className={primaryButton}
-            >
-              Discuss Technical Evaluation
-            </a>
-
-            <Link
-              href="/resources"
-              className={secondaryButton}
-            >
-              Technical Resources
-            </Link>
-
-          </div>
-
-        </div>
-
-        {/* Product development status */}
-        <div className="md:col-span-4">
-
-          <div className="rounded-xl border border-[#DCE5ED] bg-[#F4F7FA] p-6">
-
-            <h2 className="text-lg font-semibold text-[#123E63]">
-              Product Development
-            </h2>
-
-            <p className="mt-2 text-sm leading-6 text-slate-600">
-              Integration of the core reagent technology into a
-              field-testable online monitoring instrument.
-            </p>
-
-            <div className="mt-5 divide-y divide-[#DCE5ED]">
-
-              {developmentStatus.map((item) => (
-                <div
-                  key={item.title}
-                  className="flex items-center justify-between gap-4 py-3 first:pt-0 last:pb-0"
-                >
-                  <span className="text-sm text-slate-700">
-                    {item.title}
-                  </span>
-
-                  <span className="text-right text-sm font-medium text-[#123E63]">
-                    {item.status}
-                  </span>
-                </div>
-              ))}
-
-            </div>
-
-          </div>
-
-        </div>
+        <p className="mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
+          An automated colorimetric monitoring system under
+          development for continuous free chlorine analysis.
+        </p>
 
       </section>
 
-      {/* 02 — Core technology */}
-      <section aria-labelledby="technology-heading">
+      {/* 02 — Development Status */}
+
+      <section aria-labelledby="development-heading">
 
         <h2
-          id="technology-heading"
+          id="development-heading"
           className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
         >
-          Core Technology
+          Development Status
         </h2>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
 
-          {technologyHighlights.map((item) => (
+          {developmentStatus.map((item) => (
             <article
               key={item.title}
-              className="rounded-xl border border-[#DCE5ED] bg-[#F4F7FA] p-6"
+              className="rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8"
             >
 
-              <div className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
-                {item.value}
-              </div>
-
-              <h3 className="mt-3 text-sm font-semibold text-[#123E63]">
+              <h3 className="text-base font-medium text-slate-600">
                 {item.title}
               </h3>
 
-              <p className="mt-2 text-sm leading-6 text-slate-600">
-                {item.desc}
+              <p className="mt-3 text-2xl font-semibold tracking-tight text-[#123E63]">
+                {item.status}
               </p>
 
             </article>
@@ -193,61 +108,51 @@ export default function ChlorineMonitorPage() {
 
         </div>
 
-        <div className="mt-5">
-
-          <Link
-            href="/platform"
-            className="text-sm font-medium text-[#123E63] underline-offset-4 hover:underline"
-          >
-            Explore the technology platform →
-          </Link>
-
-        </div>
-
       </section>
 
-      {/* 03 — System architecture */}
-      <section className="overflow-hidden rounded-2xl bg-[#123E63] px-6 py-8 text-white md:px-10 md:py-10">
+      {/* 03 — System Architecture */}
 
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/80">
-          Analytical System Architecture
-        </p>
+      <section
+        aria-labelledby="architecture-heading"
+        className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10"
+      >
 
-        <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white md:text-3xl">
-          From water sample to digital chlorine data
+        <h2
+          id="architecture-heading"
+          className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
+        >
+          System Architecture
         </h2>
 
-        <p className="mt-4 max-w-3xl text-base leading-7 text-white/90">
-          The proposed monitor architecture integrates sample handling,
-          stabilized reagent chemistry, optical detection, and embedded
-          control within an automated analytical workflow.
-        </p>
-
-        <div className="mt-8 grid gap-6 border-t border-white/25 pt-6 sm:grid-cols-2 md:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 
           {systemArchitecture.map((item) => (
-            <div key={item.number}>
+            <article
+              key={item.number}
+              className="rounded-xl border border-[#DCE5ED] bg-white p-5 md:p-6"
+            >
 
-              <div className="text-xs font-medium tracking-wider text-white/75">
+              <p className="text-sm font-semibold text-[#123E63]">
                 {item.number}
-              </div>
+              </p>
 
-              <h3 className="mt-2 text-base font-semibold text-white">
+              <h3 className="mt-3 text-lg font-semibold leading-snug text-[#123E63]">
                 {item.title}
               </h3>
 
-              <p className="mt-2 text-sm leading-6 text-white/85">
-                {item.desc}
+              <p className="mt-3 text-sm leading-6 text-slate-700">
+                {item.description}
               </p>
 
-            </div>
+            </article>
           ))}
 
         </div>
 
       </section>
 
-      {/* 04 — Applications */}
+      {/* 04 — Intended Applications */}
+
       <section aria-labelledby="applications-heading">
 
         <h2
@@ -257,73 +162,25 @@ export default function ChlorineMonitorPage() {
           Intended Applications
         </h2>
 
-        <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-          The initial application focus is water infrastructure where
-          access to continuous chlorine data is important and routine
-          maintenance capacity is limited.
-        </p>
+        <div className="mt-6 grid gap-4 md:grid-cols-2">
 
-        <div className="mt-6 grid gap-3 md:grid-cols-2">
-
-          {applications.map((item) => (
+          {applications.map((application) => (
             <div
-              key={item}
+              key={application}
               className="flex items-center gap-3 rounded-xl border border-[#DCE5ED] bg-white p-5"
             >
 
               <span
                 aria-hidden="true"
-                className="h-2 w-2 shrink-0 rounded-full bg-[#123E63]"
+                className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#123E63]"
               />
 
-              <span className="text-sm font-medium leading-6 text-slate-700">
-                {item}
-              </span>
+              <p className="text-base font-medium leading-6 text-[#123E63]">
+                {application}
+              </p>
 
             </div>
           ))}
-
-        </div>
-
-      </section>
-
-      {/* 05 — Commercial and technical collaboration */}
-      <section className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10">
-
-        <div className="grid gap-6 md:grid-cols-12 md:items-center">
-
-          <div className="md:col-span-8">
-
-            <h2 className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
-              Pilot & OEM Partnerships
-            </h2>
-
-            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-              OneStep Technologies welcomes collaboration with water
-              operators, instrument manufacturers, and OEM partners on
-              technical evaluation, pilot planning, reagent integration,
-              and module development.
-            </p>
-
-          </div>
-
-          <div className="flex flex-col items-start gap-3 md:col-span-4 md:items-end">
-
-            <a
-              href="mailto:zhang@onestep-technologies.com"
-              className={primaryButton}
-            >
-              Contact OneStep
-            </a>
-
-            <Link
-              href="/manufacturing"
-              className={secondaryButton}
-            >
-              Manufacturing Model
-            </Link>
-
-          </div>
 
         </div>
 
