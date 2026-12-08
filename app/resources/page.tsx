@@ -62,10 +62,10 @@ const workingPapers: Publication[] = [
     title:
       "A Mathematical Framework for Free Chlorine Breakthrough Detection Following Prolonged Chlorine-Free Operation",
     desc:
-      "A mathematical framework examining how sensor sensitivity, measurement noise, response time, and operating history affect free chlorine breakthrough detection. The study identifies conditions under which correct calibration cannot guarantee reliable detection and proposes breakthrough detection following prolonged chlorine-free operation as an independent performance requirement for online chlorine monitoring systems.",
+      "A mathematical framework defining the limits of free chlorine breakthrough detection following prolonged chlorine-free operation and proposing breakthrough detection capability as an independent performance requirement for reverse osmosis membrane protection.",
     author: "Hao Zhang",
     year: "2026",
-    details: "Posted December 7, 2026 · Version 1",
+    details: "Posted December 7, 2026",
     doi: "10.33774/coe-2026-n0z5n",
     url: "https://www.cambridge.org/engage/coe/article-details/6b0f41860dac98ccc854cfb1",
   },
@@ -75,10 +75,10 @@ const workingPapers: Publication[] = [
     title:
       "From Diamonds to Chemical Reagents: Four Strategies for Improving Chemical Stability",
     desc:
-      "A conceptual framework examining four strategies for chemical stabilization through thermodynamics, reaction kinetics, reaction pathways, and the chemical environment. The study emphasizes functional analytical performance and the distinction between sealed-storage stability and in-use stability in analytical reagent development.",
+      "A conceptual framework examining four strategies for chemical stabilization through thermodynamics, reaction kinetics, reaction pathways, and the chemical environment.",
     author: "Hao Zhang",
     year: "2026",
-    details: "Posted December 7, 2026 · Version 1",
+    details: "Posted December 7, 2026",
     doi: "10.33774/coe-2026-9sb3v",
     url: "https://www.cambridge.org/engage/coe/article-details/6b0f3c0a3ac5d20da8604148",
   },
@@ -188,9 +188,8 @@ export default function ResourcesPage() {
 
         <p className="mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
           Scientific publications and working papers covering reagent
-          chemistry, chemical stability, optical measurement,
-          mathematical modeling, analytical performance, and water
-          data infrastructure.
+          chemistry, chemical stability, analytical measurement, and
+          water data infrastructure.
         </p>
 
       </section>
@@ -229,15 +228,6 @@ export default function ResourcesPage() {
           Working Papers
         </h2>
 
-        <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-          Research contributions exploring analytical measurement,
-          mathematical modeling, and chemical stability.
-        </p>
-
-        <p className="mt-2 text-sm leading-6 text-slate-500">
-          These working papers have not yet undergone formal peer review.
-        </p>
-
         <div className="mt-6 space-y-5">
 
           {workingPapers.map((item) => (
@@ -264,9 +254,8 @@ export default function ResourcesPage() {
             </h2>
 
             <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-              For technical documentation, analytical evaluation,
-              research collaboration, or instrument integration,
-              contact OneStep Technologies.
+              For analytical evaluation, research collaboration,
+              or instrument integration, contact OneStep Technologies.
             </p>
 
           </div>
