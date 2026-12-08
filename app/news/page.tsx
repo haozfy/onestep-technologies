@@ -1,90 +1,79 @@
-import type { Metadata } from "next";
-import Image from "next/image";
+
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "News | OneStep Technologies",
-  description:
-    "Company news, scientific publications, industry recognition, and research developments from OneStep Technologies.",
-};
-
 type NewsItem = {
-  title: string;
-  date: string;
   category: string;
-  href: string;
+  date: string;
+  title: string;
   description: string;
-  image?: string;
-  imageAlt?: string;
+  href: string;
 };
 
-const newsItems: NewsItem[] = [
+const news: NewsItem[] = [
   {
-    title: "OneStep Technologies Joins NVIDIA Inception",
-    date: "October 2026",
     category: "Company News",
+    date: "October 2026",
+    title: "OneStep Technologies Joins NVIDIA Inception",
+    description:
+      "OneStep Technologies has joined NVIDIA Inception and plans to explore AI-assisted data analysis, instrument monitoring, and remote diagnostics for automated water monitoring.",
     href: "/news/nvidia-inception",
-    image: "/images/onestep.png",
-    imageAlt: "OneStep Technologies and NVIDIA Inception Program",
-    description:
-      "OneStep Technologies has joined NVIDIA Inception and plans to explore AI-assisted data analysis, instrument performance monitoring, and remote diagnostics for automated water monitoring.",
   },
   {
+    category: "Publication",
+    date: "October 2026",
     title: "New Viewpoint Published in ACS ES&T Water",
-    date: "October 2026",
-    category: "Publication",
+    description:
+      "Hao Zhang's Viewpoint examines online free chlorine monitoring as part of the data infrastructure of circular water systems.",
     href: "/news/acs-viewpoint",
-    description:
-      "Published as part of the ACS cross-journal Special Issue 'Circular Water Economy,' Hao Zhang's Viewpoint examines the role of online free chlorine monitoring in modern water data infrastructure.",
   },
   {
-    title: "OneStep Technologies Research Featured in Scienmag",
-    date: "October 2026",
     category: "Media Coverage",
+    date: "October 2026",
+    title: "OneStep Technologies Research Featured in Scienmag",
+    description:
+      "Scienmag featured research on a stabilized single-reagent TMB method for free chlorine monitoring.",
     href: "/news/scienmag-coverage",
-    description:
-      "Scienmag featured research on OneStep's stabilized single-reagent TMB method for free chlorine monitoring, highlighting its agreement with DPD measurements and potential applications in automated water analysis.",
   },
   {
+    category: "Publication",
+    date: "October 2026",
     title: "New Publication on Single-Reagent Free Chlorine Monitoring",
-    date: "October 2026",
-    category: "Publication",
+    description:
+      "Published in Environmental Monitoring and Assessment, the study evaluates stabilized single-reagent TMB chemistry across drinking-water-related matrices.",
     href: "/news/single-reagent-free-chlorine-monitoring",
-    description:
-      "Published in Environmental Monitoring and Assessment, the study evaluates stabilized single-reagent TMB chemistry across drinking-water-related matrices and reports close agreement with routine DPD measurements.",
   },
   {
-    title: "New Publication on Fixed-Time Free Chlorine Measurement",
-    date: "October 2026",
     category: "Publication",
+    date: "October 2026",
+    title: "New Publication on Fixed-Time Free Chlorine Measurement",
+    description:
+      "Published in Next Research, the study examines fixed-time readout selection from TMB reaction profiles.",
     href: "/news/simplified-free-chlorine-measurement",
-    description:
-      "The study examines time-resolved TMB reaction profiles to establish a fixed-time readout for simplified free chlorine measurement.",
   },
   {
+    category: "Industry Recognition",
+    date: "August 2026",
     title: "Hao Zhang Recognized as 2026 WaterWorld Emerging Leader",
-    date: "August 2026",
-    category: "Industry Recognition",
+    description:
+      "Hao Zhang, Founder of OneStep Technologies, was named a 2026 WaterWorld Emerging Leader.",
     href: "/news/waterworld-2026",
-    description:
-      "OneStep Technologies Founder and Director of Technology Hao Zhang was recognized by WaterWorld as a 2026 Emerging Leader in the water industry.",
   },
   {
-    title: "OneStep Technologies Presents at ACS Fall 2026",
-    date: "August 2026",
     category: "Conference",
-    href: "/news/acs-fall-2026",
+    date: "August 2026",
+    title: "OneStep Technologies Presents at ACS Fall 2026",
     description:
-      "Hao Zhang presented OneStep Technologies' work on a low-maintenance kinetic optical method for continuous free chlorine monitoring at ACS Fall 2026.",
+      "Hao Zhang presented a fixed-time optical method for continuous free chlorine monitoring using stabilized TMB-derived chemistry.",
+    href: "/news/acs-fall-2026",
   },
   {
-    title:
-      "OneStep Technologies Named Finalist in The Water Council’s Spring 2026 Tech Challenge",
-    date: "May 2026",
     category: "Industry Recognition",
-    href: "/news/water-council-tech-challenge-2026",
+    date: "May 2026",
+    title:
+      "OneStep Technologies Named Finalist in The Water Council's Spring 2026 Tech Challenge",
     description:
-      "OneStep Technologies was selected as a finalist in The Water Council’s Spring 2026 Tech Challenge for its continuous free chlorine monitoring technology.",
+      "OneStep Technologies was selected as a finalist for its continuous free chlorine monitoring technology.",
+    href: "/news/water-council-tech-challenge-2026",
   },
 ];
 
@@ -92,7 +81,6 @@ export default function NewsPage() {
   return (
     <div className="space-y-12 bg-white text-slate-800 md:space-y-16">
 
-      {/* 01 — News introduction */}
       <section>
 
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
@@ -103,106 +91,60 @@ export default function NewsPage() {
           News
         </h1>
 
-        <p className="mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-          Company developments, scientific publications, industry
-          recognition, and research activities from OneStep Technologies.
-        </p>
-
       </section>
 
-      {/* 02 — News archive */}
-      <section
-        aria-label="Company news"
-        className="space-y-5"
-      >
+      <section aria-label="Company news">
 
-        {newsItems.map((item) => (
-          <article key={item.href}>
+        <div className="grid gap-5 md:grid-cols-2">
 
+          {news.map((item) => (
             <Link
+              key={item.href}
               href={item.href}
-              className="group block rounded-xl border border-[#DCE5ED] bg-white p-6 transition-colors hover:border-[#123E63] hover:bg-[#F4F7FA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63] md:p-8"
+              className="group flex h-full flex-col rounded-xl border border-[#DCE5ED] bg-white p-6 transition-colors hover:border-[#123E63] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63] md:p-8"
             >
 
-              <div
-                className={
-                  item.image
-                    ? "grid gap-6 md:grid-cols-12 md:items-center"
-                    : ""
-                }
-              >
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">
 
-                {/* News content */}
-                <div className={item.image ? "md:col-span-7" : ""}>
+                <span className="font-semibold text-[#123E63]">
+                  {item.category}
+                </span>
 
-                  {/* Category and date */}
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+                <span className="text-slate-400">
+                  ·
+                </span>
 
-                    <span className="text-xs font-semibold uppercase tracking-wider text-[#123E63]">
-                      {item.category}
-                    </span>
+                <span className="text-slate-500">
+                  {item.date}
+                </span>
 
-                    <span
-                      aria-hidden="true"
-                      className="text-slate-300"
-                    >
-                      ·
-                    </span>
+              </div>
 
-                    <span className="text-sm text-slate-500">
-                      {item.date}
-                    </span>
+              <h2 className="mt-4 text-xl font-semibold leading-snug tracking-tight text-[#123E63] group-hover:underline group-hover:underline-offset-4 md:text-2xl">
+                {item.title}
+              </h2>
 
-                  </div>
+              <p className="mt-4 text-base leading-7 text-slate-700">
+                {item.description}
+              </p>
 
-                  {/* News title */}
-                  <h2 className="mt-3 max-w-4xl text-xl font-semibold leading-snug tracking-tight text-[#123E63] md:text-2xl">
-                    {item.title}
-                  </h2>
+              <div className="mt-auto pt-6">
 
-                  {/* News summary */}
-                  <p className="mt-3 max-w-3xl text-base leading-7 text-slate-600">
-                    {item.description}
-                  </p>
+                <div className="border-t border-[#DCE5ED] pt-5">
 
-                  {/* Read more */}
-                  <div className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#123E63]">
-
+                  <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#123E63]">
                     Read more
-
-                    <span
-                      aria-hidden="true"
-                      className="transition-transform group-hover:translate-x-1"
-                    >
-                      →
-                    </span>
-
-                  </div>
+                    <span aria-hidden="true">→</span>
+                  </span>
 
                 </div>
-
-                {/* Optional news image */}
-                {item.image && (
-                  <div className="overflow-hidden rounded-lg border border-[#DCE5ED] bg-white p-3 md:col-span-5">
-
-                    <Image
-                      src={item.image}
-                      alt={item.imageAlt ?? ""}
-                      width={1200}
-                      height={600}
-                      sizes="(max-width: 767px) 100vw, 40vw"
-                      className="h-auto w-full object-contain"
-                    />
-
-                  </div>
-                )}
 
               </div>
 
             </Link>
+          ))}
 
-          </article>
-        ))}
+        </div>
 
       </section>
 
