@@ -1,6 +1,4 @@
 
-import Link from "next/link";
-
 const technologies = [
   {
     value: "Up to 24 months",
@@ -63,12 +61,6 @@ const patentPortfolio = [
   },
 ];
 
-const primaryButton =
-  "inline-flex items-center justify-center rounded-lg bg-[#123E63] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0D2E4A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
-
-const secondaryButton =
-  "inline-flex items-center justify-center rounded-lg border border-[#123E63] bg-white px-5 py-3 text-sm font-medium text-[#123E63] transition-colors hover:bg-[#F4F7FA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
-
 export default function HomePage() {
   return (
     <div className="space-y-16 bg-white text-slate-800 md:space-y-20">
@@ -94,24 +86,6 @@ export default function HomePage() {
           for automated water analysis, with a focus on
           low-maintenance online free chlorine monitoring.
         </p>
-
-        <div className="mt-8 flex flex-wrap gap-3">
-
-          <Link
-            href="/platform"
-            className={primaryButton}
-          >
-            Technology Overview
-          </Link>
-
-          <Link
-            href="/resources"
-            className={secondaryButton}
-          >
-            Technical Resources
-          </Link>
-
-        </div>
 
       </section>
 
@@ -258,46 +232,6 @@ export default function HomePage() {
 
             </div>
           ))}
-
-        </div>
-
-      </section>
-
-      {/* 05 — Commercial Partnerships */}
-
-      <section
-        aria-labelledby="partnerships-heading"
-        className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10"
-      >
-
-        <h2
-          id="partnerships-heading"
-          className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
-        >
-          Commercial Partnerships
-        </h2>
-
-        <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700">
-          Technology evaluation, reagent integration,
-          licensing, and manufacturing collaboration with
-          instrument manufacturers and OEM partners.
-        </p>
-
-        <div className="mt-6 flex flex-wrap gap-3">
-
-          <Link
-            href="/manufacturing"
-            className={primaryButton}
-          >
-            Manufacturing Model
-          </Link>
-
-          <a
-            href="mailto:contact@onestep-technologies.com"
-            className={secondaryButton}
-          >
-            Contact Us
-          </a>
 
         </div>
 
