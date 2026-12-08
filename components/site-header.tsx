@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -5,10 +6,9 @@ import Link from "next/link";
 import { useState } from "react";
 
 const nav = [
-  { href: "/", label: "Overview" },
-  { href: "/chlorine-monitor", label: "Product" },
+  { href: "/", label: "Home" },
   { href: "/platform", label: "Platform" },
-  { href: "/manufacturing", label: "Manufacturing" },
+  { href: "/applications", label: "Applications" },
   { href: "/resources", label: "Resources" },
   { href: "/news", label: "News" },
 ];
@@ -41,7 +41,7 @@ export function SiteHeader() {
             </div>
 
             <div className="mt-0.5 text-xs text-slate-500">
-              Online Free Chlorine Monitoring
+              Water Analysis Technologies
             </div>
           </div>
         </Link>

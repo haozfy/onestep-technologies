@@ -1,3 +1,4 @@
+
 import "./globals.css";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
@@ -8,9 +9,9 @@ import { SiteFooter } from "../components/site-footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "OneStep Technologies | Online Free Chlorine Monitoring",
+  title: "OneStep Technologies | Water Analysis Technologies",
   description:
-    "Stabilized reagent systems and time-gated single-read optical detection platforms for practical online free chlorine monitoring and automated water analysis.",
+    "Stabilized reagent chemistry and optical detection technologies for automated water analysis, including online free chlorine monitoring.",
   robots: {
     index: true,
     follow: true,

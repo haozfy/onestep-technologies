@@ -1,24 +1,26 @@
+
 import type { MetadataRoute } from "next";
 
+const baseUrl = "https://www.onestep-technologies.com";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: "https://www.onestep-technologies.com/",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-    {
-      url: "https://www.onestep-technologies.com/news",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: "https://www.onestep-technologies.com/news/waterworld-2026",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
+  const pages = [
+    "",
+    "/platform",
+    "/applications",
+    "/resources",
+    "/news",
+    "/news/nvidia-inception",
+    "/news/acs-viewpoint",
+    "/news/scienmag-coverage",
+    "/news/single-reagent-free-chlorine-monitoring",
+    "/news/simplified-free-chlorine-measurement",
+    "/news/waterworld-2026",
+    "/news/acs-fall-2026",
+    "/news/water-council-tech-challenge-2026",
   ];
+
+  return pages.map((page) => ({
+    url: `${baseUrl}${page}`,
+  }));
 }
