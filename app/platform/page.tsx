@@ -18,25 +18,6 @@ const technologies = [
   },
 ];
 
-const measurementWorkflow = [
-  {
-    number: "01",
-    title: "Reaction characterization",
-  },
-  {
-    number: "02",
-    title: "Predefined measurement time",
-  },
-  {
-    number: "03",
-    title: "Single absorbance reading",
-  },
-  {
-    number: "04",
-    title: "Quantitation",
-  },
-];
-
 const systemArchitecture = [
   {
     title: "Automated Fluidics",
@@ -133,102 +114,7 @@ export default function PlatformPage() {
 
       </section>
 
-      {/* 03 — Measurement Architecture */}
-
-      <section aria-labelledby="measurement-heading">
-
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
-          Measurement Architecture
-        </p>
-
-        <h2
-          id="measurement-heading"
-          className="mt-4 max-w-4xl text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
-        >
-          From reaction characterization to routine single-read measurement
-        </h2>
-
-        <div className="mt-6 grid gap-5 md:grid-cols-2">
-
-          {/* Method Development */}
-
-          <article className="rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8">
-
-            <p className="text-sm font-semibold text-[#123E63]">
-              01
-            </p>
-
-            <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#123E63]">
-              Method Development
-            </h3>
-
-            <p className="mt-4 text-base leading-7 text-slate-700">
-              Time-resolved reaction profiles are evaluated to
-              establish a predefined measurement time and characterize
-              the effects of concentration, temperature, timing,
-              and interfering species.
-            </p>
-
-            <p className="mt-4 text-base leading-7 text-slate-700">
-              Measurement timing is selected to obtain a reproducible
-              free chlorine response while limiting contributions
-              from more slowly reacting combined chlorine species.
-            </p>
-
-          </article>
-
-          {/* Routine Measurement */}
-
-          <article className="rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8">
-
-            <p className="text-sm font-semibold text-[#123E63]">
-              02
-            </p>
-
-            <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#123E63]">
-              Routine Measurement
-            </h3>
-
-            <p className="mt-4 text-base leading-7 text-slate-700">
-              Once the measurement time is established for the
-              defined analytical conditions, quantitation requires
-              one absorbance reading per analytical cycle.
-            </p>
-
-          </article>
-
-        </div>
-
-        {/* Measurement Workflow */}
-
-        <div className="mt-6 rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-5 md:p-8">
-
-          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-
-            {measurementWorkflow.map((item) => (
-              <div
-                key={item.number}
-                className="rounded-lg border border-[#DCE5ED] bg-white p-5"
-              >
-
-                <p className="text-sm font-semibold text-[#123E63]">
-                  {item.number}
-                </p>
-
-                <h3 className="mt-3 text-base font-semibold leading-snug text-[#123E63]">
-                  {item.title}
-                </h3>
-
-              </div>
-            ))}
-
-          </div>
-
-        </div>
-
-      </section>
-
-      {/* 04 — Analytical System Integration */}
+      {/* 03 — Analytical System Integration */}
 
       <section aria-labelledby="integration-heading">
 
