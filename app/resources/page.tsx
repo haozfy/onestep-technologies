@@ -84,9 +84,6 @@ const workingPapers: Publication[] = [
   },
 ];
 
-const primaryButton =
-  "inline-flex items-center justify-center rounded-lg bg-[#123E63] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0D2E4A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
-
 const publicationLink =
   "inline-flex items-center gap-2 text-sm font-semibold text-[#123E63] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
 
@@ -102,6 +99,7 @@ function PublicationCard({
     <article className="rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8">
 
       {/* Journal and publication type */}
+
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
 
         <span className="text-sm font-semibold text-[#123E63]">
@@ -115,6 +113,7 @@ function PublicationCard({
       </div>
 
       {/* Publication title */}
+
       <h3 className="mt-4 max-w-4xl text-xl font-semibold leading-snug tracking-tight text-[#123E63] md:text-2xl">
 
         <a
@@ -129,11 +128,13 @@ function PublicationCard({
       </h3>
 
       {/* Description */}
+
       <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700">
         {item.desc}
       </p>
 
       {/* Publication metadata */}
+
       <div className="mt-5 space-y-1 text-sm leading-6 text-slate-500">
 
         <p>
@@ -151,6 +152,7 @@ function PublicationCard({
       </div>
 
       {/* Publication link */}
+
       <div className="mt-6 border-t border-[#DCE5ED] pt-5">
 
         <a
@@ -176,6 +178,7 @@ export default function ResourcesPage() {
     <div className="space-y-16 bg-white text-slate-800 md:space-y-20">
 
       {/* 01 — Introduction */}
+
       <section>
 
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
@@ -195,6 +198,7 @@ export default function ResourcesPage() {
       </section>
 
       {/* 02 — Scientific Publications */}
+
       <section aria-labelledby="publications-heading">
 
         <h2
@@ -219,6 +223,7 @@ export default function ResourcesPage() {
       </section>
 
       {/* 03 — Working Papers */}
+
       <section aria-labelledby="working-papers-heading">
 
         <h2
@@ -237,39 +242,6 @@ export default function ResourcesPage() {
               linkLabel="View Working Paper"
             />
           ))}
-
-        </div>
-
-      </section>
-
-      {/* 04 — Technical & Research Inquiries */}
-      <section className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10">
-
-        <div className="grid gap-6 md:grid-cols-12 md:items-center">
-
-          <div className="md:col-span-8">
-
-            <h2 className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
-              Technical & Research Inquiries
-            </h2>
-
-            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-              For analytical evaluation, research collaboration,
-              or instrument integration, contact OneStep Technologies.
-            </p>
-
-          </div>
-
-          <div className="md:col-span-4 md:text-right">
-
-            <a
-              href="mailto:zhang@onestep-technologies.com"
-              className={primaryButton}
-            >
-              Contact OneStep
-            </a>
-
-          </div>
 
         </div>
 
