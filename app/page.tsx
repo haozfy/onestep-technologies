@@ -1,47 +1,27 @@
+
 import Link from "next/link";
 
-const patentGroups = [
-  {
-    title: "Reagent Chemistry",
-    items: [
-      "Stabilized Chromogenic Reagent Architecture",
-    ],
-  },
-  {
-    title: "Detection & System Architecture",
-    items: [
-      "Time-Gated Single-Read Optical Detection Architecture for Automated Water Monitoring",
-      "Integrated Chromogenic Analytical System Architecture with Flow-Cell Optical Detection",
-    ],
-  },
-  {
-    title: "Manufacturing & Deployment",
-    items: [
-      "Chromogenic Reagent Systems for Continuous Automated Water Quality Monitoring",
-      "Industrial-Scale Non-Aqueous Chromogenic Reagent Manufacturing Platform",
-    ],
-  },
-];
-
-const technologyHighlights = [
+const technologies = [
   {
     value: "Up to 24 months",
     title: "Reagent stability",
-    desc: "Under sealed storage conditions.",
+    description: "Under sealed storage conditions.",
   },
   {
     value: "Single reagent",
     title: "Stabilized chemistry",
-    desc: "TMB-derived chromogenic chemistry with simplified reagent handling.",
+    description:
+      "Stabilized TMB-derived chromogenic chemistry.",
   },
   {
     value: "One reading",
     title: "Time-gated optical detection",
-    desc: "One absorbance reading per analytical cycle at a predefined measurement time, without slope fitting, derivative calculations, or regression-window selection.",
+    description:
+      "One absorbance measurement per analytical cycle at a predefined time.",
   },
 ];
 
-const infrastructureSteps = [
+const infrastructure = [
   {
     number: "01",
     title: "Analytical chemistry",
@@ -60,59 +40,83 @@ const infrastructureSteps = [
   },
 ];
 
+const patentPortfolio = [
+  {
+    category: "Reagent Chemistry",
+    patents: [
+      "Stabilized Chromogenic Reagent Architecture",
+    ],
+  },
+  {
+    category: "Detection & System Architecture",
+    patents: [
+      "Time-Gated Single-Read Optical Detection Architecture for Automated Water Monitoring",
+      "Integrated Chromogenic Analytical System Architecture with Flow-Cell Optical Detection",
+    ],
+  },
+  {
+    category: "Manufacturing & Deployment",
+    patents: [
+      "Chromogenic Reagent Systems for Continuous Automated Water Quality Monitoring",
+      "Industrial-Scale Non-Aqueous Chromogenic Reagent Manufacturing Platform",
+    ],
+  },
+];
+
 const primaryButton =
   "inline-flex items-center justify-center rounded-lg bg-[#123E63] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0D2E4A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
 
 const secondaryButton =
   "inline-flex items-center justify-center rounded-lg border border-[#123E63] bg-white px-5 py-3 text-sm font-medium text-[#123E63] transition-colors hover:bg-[#F4F7FA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
 
-export default function Home() {
+export default function HomePage() {
   return (
     <div className="space-y-16 bg-white text-slate-800 md:space-y-20">
 
-      {/* 01 — Corporate introduction */}
-      <section>
+      {/* 01 — Hero */}
 
-        <div className="max-w-4xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
-            Water Analytics · Reagent Technology
-          </p>
+      <section aria-labelledby="hero-heading">
 
-          <h1 className="mt-4 max-w-3xl text-4xl font-semibold leading-tight tracking-tight text-[#123E63] md:text-5xl">
-            Advanced chemistry for continuous water monitoring
-          </h1>
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
+          Water Analytics · Reagent Technology
+        </p>
 
-          <p className="mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-            OneStep Technologies develops stabilized chromogenic reagent
-            platforms and optical detection architectures for automated water
-            analysis. Our current focus is online free chlorine monitoring.
-          </p>
+        <h1
+          id="hero-heading"
+          className="mt-4 max-w-5xl text-4xl font-semibold leading-tight tracking-tight text-[#123E63] md:text-6xl"
+        >
+          Advanced chemistry for continuous water monitoring
+        </h1>
 
-          <p className="mt-3 max-w-3xl text-base leading-7 text-slate-600">
-            Our platform targets lower routine maintenance through chemistry
-            and analytical system design.
-          </p>
+        <p className="mt-6 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
+          OneStep Technologies develops stabilized chromogenic
+          reagent platforms and optical detection technologies
+          for automated water analysis, with a focus on
+          low-maintenance online free chlorine monitoring.
+        </p>
 
-          <div className="mt-7 flex flex-wrap gap-3">
-            <Link
-              href="/platform"
-              className={primaryButton}
-            >
-              Technology Overview
-            </Link>
+        <div className="mt-8 flex flex-wrap gap-3">
 
-            <Link
-              href="/resources"
-              className={secondaryButton}
-            >
-              Technical Resources
-            </Link>
-          </div>
+          <Link
+            href="/platform"
+            className={primaryButton}
+          >
+            Technology Overview
+          </Link>
+
+          <Link
+            href="/resources"
+            className={secondaryButton}
+          >
+            Technical Resources
+          </Link>
+
         </div>
 
       </section>
 
       {/* 02 — Core Technology */}
+
       <section aria-labelledby="technology-heading">
 
         <h2
@@ -122,77 +126,71 @@ export default function Home() {
           Core Technology
         </h2>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
-          {technologyHighlights.map((item) => (
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
+
+          {technologies.map((item) => (
             <article
               key={item.title}
-              className="rounded-xl border border-[#DCE5ED] bg-[#F4F7FA] p-6"
+              className="rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8"
             >
-              <div className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
-                {item.value}
-              </div>
 
-              <h3 className="mt-3 text-sm font-semibold text-[#123E63]">
+              <p className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
+                {item.value}
+              </p>
+
+              <h3 className="mt-4 text-lg font-semibold text-[#123E63]">
                 {item.title}
               </h3>
 
-              <p className="mt-2 text-sm leading-6 text-slate-600">
-                {item.desc}
+              <p className="mt-3 text-sm leading-6 text-slate-700">
+                {item.description}
               </p>
+
             </article>
           ))}
-        </div>
-
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 text-sm leading-6 text-slate-600">
-
-          <p>
-            Technical documentation includes a white paper and public preprints.
-          </p>
-
-          <Link
-            href="/resources"
-            className="font-medium text-[#123E63] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]"
-          >
-            View technical documentation{" "}
-            <span aria-hidden="true">→</span>
-          </Link>
 
         </div>
+
       </section>
 
       {/* 03 — Water Data Infrastructure */}
-      <section className="overflow-hidden rounded-2xl bg-[#123E63] px-6 py-8 text-white md:px-10 md:py-10">
 
-        <div className="max-w-3xl">
+      <section
+        aria-labelledby="infrastructure-heading"
+        className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10"
+      >
 
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/80">
-            Water Data Infrastructure
-          </p>
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#123E63]">
+          Water Data Infrastructure
+        </p>
 
-          <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white md:text-3xl">
-            From chlorine measurement to decision-ready water data
-          </h2>
+        <h2
+          id="infrastructure-heading"
+          className="mt-4 max-w-4xl text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
+        >
+          From water chemistry to operational decisions
+        </h2>
 
-          <p className="mt-4 text-base leading-7 text-white/90">
-            Our long-term focus is the analytical measurement layer of digital
-            water systems, connecting water chemistry with operational
-            applications such as alarms, dosing control, and remote monitoring.
-          </p>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700">
+          Online analytical measurements can inform alarms,
+          dosing control, and remote monitoring.
+        </p>
 
-        </div>
+        <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
 
-        <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-white/25 pt-6 md:grid-cols-4">
+          {infrastructure.map((item) => (
+            <div
+              key={item.number}
+              className="rounded-lg border border-[#DCE5ED] bg-white p-5 md:p-6"
+            >
 
-          {infrastructureSteps.map((step) => (
-            <div key={step.number}>
+              <p className="text-sm font-semibold text-[#123E63]">
+                {item.number}
+              </p>
 
-              <div className="text-xs font-medium tracking-wider text-white/75">
-                {step.number}
-              </div>
-
-              <div className="mt-2 text-base font-medium text-white">
-                {step.title}
-              </div>
+              <h3 className="mt-3 text-base font-semibold leading-snug text-[#123E63]">
+                {item.title}
+              </h3>
 
             </div>
           ))}
@@ -202,46 +200,63 @@ export default function Home() {
       </section>
 
       {/* 04 — Patent Portfolio */}
-      <section aria-labelledby="patent-heading">
+
+      <section aria-labelledby="patents-heading">
 
         <h2
-          id="patent-heading"
+          id="patents-heading"
           className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
         >
           Patent Portfolio
         </h2>
 
-        <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-          Our portfolio of patent filings spans reagent chemistry, optical
-          detection, analytical system integration, deployment workflows, and
-          industrial-scale manufacturing.
+        <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700">
+          Patent filings cover reagent chemistry, optical
+          detection, analytical system integration, deployment,
+          and industrial-scale manufacturing.
         </p>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="mt-6 divide-y divide-[#DCE5ED] rounded-xl border border-[#DCE5ED] bg-white">
 
-          {patentGroups.map((group) => (
-            <article
-              key={group.title}
-              className="rounded-xl border border-[#DCE5ED] bg-white p-6"
+          {patentPortfolio.map((group) => (
+            <div
+              key={group.category}
+              className="grid gap-4 p-6 md:grid-cols-12 md:gap-8 md:p-8"
             >
 
-              <h3 className="text-base font-semibold text-[#123E63]">
-                {group.title}
-              </h3>
+              <div className="md:col-span-4">
 
-              <ul className="mt-4 divide-y divide-[#DCE5ED] text-sm leading-6 text-slate-700">
+                <h3 className="text-base font-semibold leading-6 text-[#123E63]">
+                  {group.category}
+                </h3>
 
-                {group.items.map((item) => (
-                  <li
-                    key={item}
-                    className="py-3 first:pt-0 last:pb-0"
-                  >
-                    {item}
-                  </li>
-                ))}
+              </div>
 
-              </ul>
-            </article>
+              <div className="md:col-span-8">
+
+                <ul className="space-y-4">
+
+                  {group.patents.map((patent) => (
+                    <li
+                      key={patent}
+                      className="flex items-start gap-3 text-sm leading-6 text-slate-700 md:text-base"
+                    >
+
+                      <span
+                        aria-hidden="true"
+                        className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#123E63]"
+                      />
+
+                      <span>{patent}</span>
+
+                    </li>
+                  ))}
+
+                </ul>
+
+              </div>
+
+            </div>
           ))}
 
         </div>
@@ -249,34 +264,40 @@ export default function Home() {
       </section>
 
       {/* 05 — Commercial Partnerships */}
-      <section className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10">
 
-        <div className="grid gap-6 md:grid-cols-12 md:items-center">
+      <section
+        aria-labelledby="partnerships-heading"
+        className="rounded-2xl border border-[#DCE5ED] bg-[#F4F7FA] p-6 md:p-10"
+      >
 
-          <div className="md:col-span-8">
+        <h2
+          id="partnerships-heading"
+          className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
+        >
+          Commercial Partnerships
+        </h2>
 
-            <h2 className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
-              Commercial Partnerships
-            </h2>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700">
+          Technology evaluation, reagent integration,
+          licensing, and manufacturing collaboration with
+          instrument manufacturers and OEM partners.
+        </p>
 
-            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-              We welcome discussions with instrument manufacturers and OEM
-              partners on technology evaluation, reagent integration, licensing,
-              and manufacturing collaboration.
-            </p>
+        <div className="mt-6 flex flex-wrap gap-3">
 
-          </div>
+          <Link
+            href="/manufacturing"
+            className={primaryButton}
+          >
+            Manufacturing Model
+          </Link>
 
-          <div className="flex flex-col items-start gap-3 md:col-span-4 md:items-end">
-
-            <Link
-              href="/manufacturing"
-              className={primaryButton}
-            >
-              Manufacturing Model
-            </Link>
-
-          </div>
+          <a
+            href="mailto:contact@onestep-technologies.com"
+            className={secondaryButton}
+          >
+            Contact Us
+          </a>
 
         </div>
 
