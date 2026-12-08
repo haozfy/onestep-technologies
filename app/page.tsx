@@ -39,26 +39,11 @@ const infrastructure = [
 ];
 
 const patentPortfolio = [
-  {
-    category: "Reagent Chemistry",
-    patents: [
-      "Stabilized Chromogenic Reagent Architecture",
-    ],
-  },
-  {
-    category: "Detection & System Architecture",
-    patents: [
-      "Time-Gated Single-Read Optical Detection Architecture for Automated Water Monitoring",
-      "Integrated Chromogenic Analytical System Architecture with Flow-Cell Optical Detection",
-    ],
-  },
-  {
-    category: "Manufacturing & Deployment",
-    patents: [
-      "Chromogenic Reagent Systems for Continuous Automated Water Quality Monitoring",
-      "Industrial-Scale Non-Aqueous Chromogenic Reagent Manufacturing Platform",
-    ],
-  },
+  "Reagent Chemistry",
+  "Time-Gated Single-Read Detection",
+  "Flow-Cell Optical Detection",
+  "Continuous Automated Water Monitoring",
+  "Industrial-Scale Reagent Manufacturing",
 ];
 
 export default function HomePage() {
@@ -184,56 +169,27 @@ export default function HomePage() {
           Patent Portfolio
         </h2>
 
-        <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700">
-          Patent filings cover reagent chemistry, optical
-          detection, analytical system integration, deployment,
-          and industrial-scale manufacturing.
-        </p>
+        <ul className="mt-6 divide-y divide-[#DCE5ED] rounded-xl border border-[#DCE5ED] bg-white">
 
-        <div className="mt-6 divide-y divide-[#DCE5ED] rounded-xl border border-[#DCE5ED] bg-white">
-
-          {patentPortfolio.map((group) => (
-            <div
-              key={group.category}
-              className="grid gap-4 p-6 md:grid-cols-12 md:gap-8 md:p-8"
+          {patentPortfolio.map((patent) => (
+            <li
+              key={patent}
+              className="flex items-center gap-4 px-6 py-5 md:px-8 md:py-6"
             >
 
-              <div className="md:col-span-4">
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#123E63]"
+              />
 
-                <h3 className="text-base font-semibold leading-6 text-[#123E63]">
-                  {group.category}
-                </h3>
+              <span className="text-base font-medium leading-6 text-[#123E63]">
+                {patent}
+              </span>
 
-              </div>
-
-              <div className="md:col-span-8">
-
-                <ul className="space-y-4">
-
-                  {group.patents.map((patent) => (
-                    <li
-                      key={patent}
-                      className="flex items-start gap-3 text-sm leading-6 text-slate-700 md:text-base"
-                    >
-
-                      <span
-                        aria-hidden="true"
-                        className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#123E63]"
-                      />
-
-                      <span>{patent}</span>
-
-                    </li>
-                  ))}
-
-                </ul>
-
-              </div>
-
-            </div>
+            </li>
           ))}
 
-        </div>
+        </ul>
 
       </section>
 
