@@ -43,7 +43,7 @@ const publications: Publication[] = [
   },
   {
     journal: "Next Research",
-    type: "Short Communication",
+    type: "Research Article",
     title:
       "Fixed-time readout selection from TMB reaction profiles for free chlorine",
     desc:
