@@ -1,4 +1,3 @@
-
 type Publication = {
   journal: string;
   type: string;
@@ -17,6 +16,19 @@ type PublicationCardProps = {
 };
 
 const publications: Publication[] = [
+  {
+    journal: "PLOS Water",
+    type: "Research Article",
+    title:
+      "A low-maintenance online free chlorine monitoring prototype as a verification layer for in-line chlorination systems",
+    desc:
+      "Development and evaluation of a low-maintenance online free chlorine monitoring prototype integrating stabilized single-reagent chemistry and simplified instrumentation.",
+    author: "Hao Zhang",
+    year: "2026",
+    details: "Published online December 31, 2026",
+    doi: "10.1371/journal.pwat.0000640",
+    url: "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000640",
+  },
   {
     journal: "ACS ES&T Water",
     type: "Viewpoint",
