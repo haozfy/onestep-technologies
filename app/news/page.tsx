@@ -14,7 +14,7 @@ const news: NewsItem[] = [
     date: "December 2026",
     title: "New Study Published in PLOS Water",
     description:
-      "Hao Zhang's study evaluates a low-maintenance prototype that uses a single TMB reagent and simplified instrumentation to monitor free chlorine in drinking water.",
+      "The study evaluates a low-maintenance online free chlorine monitoring prototype that combines stabilized single-reagent chemistry with simplified instrumentation.",
     href: "/news/plos-water",
   },
   {
@@ -30,7 +30,7 @@ const news: NewsItem[] = [
     date: "October 2026",
     title: "New Viewpoint Published in ACS ES&T Water",
     description:
-      "Hao Zhang's Viewpoint examines online free chlorine monitoring as part of the data infrastructure of circular water systems.",
+      "This Viewpoint explores the role of online free chlorine monitoring as data infrastructure for circular water systems.",
     href: "/news/acs-viewpoint",
   },
   {
@@ -46,7 +46,7 @@ const news: NewsItem[] = [
     date: "October 2026",
     title: "New Publication on Single-Reagent Free Chlorine Monitoring",
     description:
-      "Published in Environmental Monitoring and Assessment, the study evaluates stabilized single-reagent TMB chemistry across drinking-water-related matrices.",
+      "Published in Environmental Monitoring and Assessment, the study demonstrates close agreement between a stabilized single-reagent TMB method and conventional DPD measurements.",
     href: "/news/single-reagent-free-chlorine-monitoring",
   },
   {
@@ -54,7 +54,7 @@ const news: NewsItem[] = [
     date: "October 2026",
     title: "New Publication on Fixed-Time Free Chlorine Measurement",
     description:
-      "Published in Next Research, the study examines fixed-time readout selection from TMB reaction profiles.",
+      "Research published in Next Research examines time-resolved TMB reaction profiles to identify suitable fixed-time readouts for free chlorine measurement.",
     href: "/news/simplified-free-chlorine-measurement",
   },
   {
