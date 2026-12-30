@@ -1,12 +1,12 @@
 const technologies = [
   {
-    value: "1 year",
+    value: "One year",
     title: "In-use reagent stability",
     description:
       "Designed for one year of use after opening. Tested for 24 months in sealed storage.",
   },
   {
-    value: "Single reagent",
+    value: "One reagent",
     title: "Stabilized chemistry",
     description:
       "Stabilized TMB-derived chromogenic chemistry.",
