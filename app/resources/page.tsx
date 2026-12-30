@@ -6,6 +6,10 @@ type Publication = {
   author: string;
   year: string;
   details: string;
+  collection?: {
+    name: string;
+    type: "Article Series" | "Special Issue";
+  };
   doi: string;
   url?: string;
 };
@@ -26,6 +30,10 @@ const publications: Publication[] = [
     author: "Hao Zhang",
     year: "2026",
     details: "Published online December 31, 2026",
+    collection: {
+      name: "In-line Chlorination of Drinking Water",
+      type: "Article Series",
+    },
     doi: "10.1371/journal.pwat.0000640",
     url: "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000640",
   },
@@ -39,6 +47,10 @@ const publications: Publication[] = [
     author: "Hao Zhang",
     year: "2026",
     details: "Published online October 23, 2026",
+    collection: {
+      name: "Circular Water Economy",
+      type: "Special Issue",
+    },
     doi: "10.1021/acsestwater.6c00844",
   },
   {
@@ -155,6 +167,12 @@ function PublicationCard({
 
         {item.details && (
           <p>{item.details}</p>
+        )}
+
+        {item.collection && (
+          <p>
+            Part of the <em>{item.collection.name}</em> {item.collection.type}
+          </p>
         )}
 
         <p className="break-all">
