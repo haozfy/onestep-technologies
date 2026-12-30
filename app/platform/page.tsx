@@ -1,17 +1,22 @@
 const technologies = [
   {
     number: "01",
-    title: "Stabilized Chromogenic Chemistry",
-    value: "1 year of in-use stability",
-    label: "Designed for extended reagent use after opening and installation in the analyzer.",
+    value: "One year",
+    title: "Reagent Stability",
     description:
-      "24 months of stability under sealed storage conditions.",
+      "Designed for one year of use after opening. Tested for 24 months in sealed storage.",
   },
   {
     number: "02",
-    title: "Time-Gated Single-Read Detection",
+    value: "One reagent",
+    title: "Stabilized Chromogenic Chemistry",
+    description:
+      "A stabilized TMB-derived formulation that eliminates the need for a separate pH-adjustment reagent.",
+  },
+  {
+    number: "03",
     value: "One reading",
-    label: "Per analytical cycle",
+    title: "Time-Gated Optical Detection",
     description:
       "Quantitation at a predefined measurement time without routine slope fitting, derivative calculations, or regression-window selection.",
   },
@@ -71,38 +76,30 @@ export default function PlatformPage() {
           id="technologies-heading"
           className="text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl"
         >
-          Two Complementary Technologies
+          Core Technologies
         </h2>
 
-        <div className="mt-6 grid gap-5 md:grid-cols-2">
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
 
           {technologies.map((item) => (
             <article
               key={item.number}
-              className="rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8"
+              className="rounded-xl border border-[#DCE5ED] bg-white p-6 lg:p-8"
             >
 
               <p className="text-sm font-semibold text-[#123E63]">
                 {item.number}
               </p>
 
-              <h3 className="mt-4 text-xl font-semibold leading-snug tracking-tight text-[#123E63] md:text-2xl">
-                {item.title}
+              <h3 className="mt-4 text-2xl font-semibold tracking-tight text-[#123E63] md:text-3xl">
+                {item.value}
               </h3>
 
-              <div className="mt-6 rounded-lg bg-[#F4F7FA] p-5">
+              <p className="mt-4 text-lg font-semibold leading-snug text-[#123E63]">
+                {item.title}
+              </p>
 
-                <p className="text-3xl font-semibold tracking-tight text-[#123E63]">
-                  {item.value}
-                </p>
-
-                <p className="mt-2 text-sm leading-6 text-slate-600">
-                  {item.label}
-                </p>
-
-              </div>
-
-              <p className="mt-5 text-base leading-7 text-slate-700">
+              <p className="mt-3 text-base leading-7 text-slate-700">
                 {item.description}
               </p>
 
