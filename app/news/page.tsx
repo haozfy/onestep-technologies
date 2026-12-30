@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 type NewsItem = {
@@ -10,6 +9,14 @@ type NewsItem = {
 };
 
 const news: NewsItem[] = [
+  {
+    category: "Publication",
+    date: "December 2026",
+    title: "New Study Published in PLOS Water",
+    description:
+      "Hao Zhang's study evaluates a low-maintenance prototype that uses a single TMB reagent and simplified instrumentation to monitor free chlorine in drinking water.",
+    href: "/news/plos-water",
+  },
   {
     category: "Company News",
     date: "October 2026",
