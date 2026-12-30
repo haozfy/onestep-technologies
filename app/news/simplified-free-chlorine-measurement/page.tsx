@@ -10,14 +10,10 @@ export default function NextResearchNewsPage() {
   return (
     <article className="max-w-4xl bg-white text-slate-800">
 
-      {/* Back to News */}
-
       <Link href="/news" className={linkStyle}>
         <span aria-hidden="true">←</span>
         Back to News
       </Link>
-
-      {/* News header */}
 
       <header className="mt-10">
 
@@ -43,8 +39,6 @@ export default function NextResearchNewsPage() {
 
       </header>
 
-      {/* News content */}
-
       <div className="mt-8 max-w-3xl space-y-5 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
 
         <p>
@@ -53,7 +47,7 @@ export default function NextResearchNewsPage() {
         </p>
 
         <p>
-          A research paper in <em>Next Research</em> examines how
+          A research article in <em>Next Research</em> examines how
           absorbance changes over time as tetramethylbenzidine (TMB) reacts
           with free chlorine at different concentrations.
         </p>
@@ -71,15 +65,13 @@ export default function NextResearchNewsPage() {
 
       </div>
 
-      {/* Publication card */}
-
       <section
         aria-labelledby="paper-title"
         className="mt-10 rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8"
       >
 
         <p className="text-sm font-semibold text-[#123E63]">
-          Next Research · Research Paper
+          Next Research · Research Article
         </p>
 
         <h2
