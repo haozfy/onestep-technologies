@@ -1,9 +1,9 @@
-
 const technologies = [
   {
-    value: "Up to 24 months",
-    title: "Reagent stability",
-    description: "Under sealed storage conditions.",
+    value: "1 year",
+    title: "In-use reagent stability",
+    description:
+      "Designed for one year of use after opening. Tested for 24 months in sealed storage.",
   },
   {
     value: "Single reagent",
