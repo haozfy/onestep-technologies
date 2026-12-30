@@ -10,10 +10,14 @@ export default function PlosWaterNewsPage() {
   return (
     <article className="max-w-4xl bg-white text-slate-800">
 
+      {/* Back to News */}
+
       <Link href="/news" className={linkStyle}>
         <span aria-hidden="true">←</span>
         Back to News
       </Link>
+
+      {/* News header */}
 
       <header className="mt-10">
 
@@ -39,32 +43,36 @@ export default function PlosWaterNewsPage() {
 
       </header>
 
+      {/* News content */}
+
       <div className="mt-8 max-w-3xl space-y-5 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
 
         <p>
-          How can operators verify that drinking water retains enough free
-          chlorine between site visits?
+          How can operators check whether in-line chlorination maintains
+          enough free chlorine in drinking water between site visits?
         </p>
 
         <p>
-          In a study published in <em>PLOS Water</em>, Hao Zhang, founder of
-          OneStep Technologies, evaluated an online monitoring prototype that
-          combines a stabilized TMB reagent with simplified instrumentation.
+          A new study in <em>PLOS Water</em> evaluates a prototype for
+          online free chlorine monitoring. The prototype combines a single
+          stabilized TMB reagent with simplified fluidics to reduce
+          maintenance needs.
         </p>
 
         <p>
-          The study compared the prototype’s readings with conventional DPD
-          measurements and examined how much maintenance the instrument needed
-          during repeated operation.
+          In controlled tests, the prototype’s readings closely matched
+          conventional DPD measurements. During a separate extended test,
+          no reagent replacement, recalibration, or cleaning was recorded.
         </p>
 
         <p>
-          The paper is part of the{" "}
-          <em>In-line Chlorination of Drinking Water</em>{" "}
-          Article Series.
+          The study is part of the{" "}
+          <em>In-line Chlorination of Drinking Water</em> Article Series.
         </p>
 
       </div>
+
+      {/* Publication card */}
 
       <section
         aria-labelledby="paper-title"
@@ -84,7 +92,7 @@ export default function PlosWaterNewsPage() {
         </h2>
 
         <p className="mt-4 break-words text-sm leading-6 text-slate-500">
-          Hao Zhang · 2026 · DOI: 10.1371/journal.pwat.0000640
+          DOI: 10.1371/journal.pwat.0000640
         </p>
 
         <div className="mt-6 border-t border-[#DCE5ED] pt-5">
