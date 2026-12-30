@@ -1,12 +1,11 @@
-
 const technologies = [
   {
     number: "01",
     title: "Stabilized Chromogenic Chemistry",
-    value: "Up to 24 months",
-    label: "Reagent stability under sealed storage conditions",
+    value: "1 year of in-use stability",
+    label: "Design target for reagent stability after opening and installation in the analyzer",
     description:
-      "Stabilized TMB-derived chemistry in a single-reagent formulation for automated free chlorine analysis.",
+      "After 24 months of sealed storage at room temperature, the single-reagent TMB formulation retained about 95% of its initial activity.",
   },
   {
     number: "02",
