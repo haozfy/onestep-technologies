@@ -1,104 +1,117 @@
-
-import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "ACS ES&T Water Viewpoint | OneStep Technologies",
-  description:
-    "A new Viewpoint by Hao Zhang in ACS ES&T Water explores the role of online free chlorine monitoring as water data infrastructure for circular water systems.",
-};
+const articleUrl = "https://doi.org/10.1021/acsestwater.6c00844";
 
-export default function ACSViewpointPage() {
+const linkStyle =
+  "inline-flex items-center gap-2 text-sm font-semibold text-[#123E63] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#123E63]";
+
+export default function AcsViewpointNewsPage() {
   return (
-    <div className="mx-auto max-w-5xl space-y-10">
-      <Link
-        href="/news"
-        className="inline-block text-sm font-medium text-zinc-500 hover:text-zinc-900"
-      >
-        ← Back to News
+    <article className="max-w-4xl bg-white text-slate-800">
+
+      {/* Back to News */}
+
+      <Link href="/news" className={linkStyle}>
+        <span aria-hidden="true">←</span>
+        Back to News
       </Link>
 
-      <article className="space-y-8">
-        <header className="space-y-5">
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500">
-            Publication · October 2026
-          </p>
+      {/* News header */}
 
-          <h1 className="text-3xl font-semibold leading-tight tracking-tight text-zinc-950 md:text-5xl">
-            Free Chlorine Monitoring as Water Data Infrastructure for Circular Water Systems
-          </h1>
+      <header className="mt-10">
 
-          <p className="text-lg text-zinc-600">
-            Hao Zhang · ACS ES&T Water · Viewpoint
-          </p>
-        </header>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">
 
-        <div className="overflow-hidden rounded-2xl border border-zinc-200 bg-white p-4 md:p-6">
-          <Image
-            src="/images/ACS.png"
-            alt="ACS ES&T Water Viewpoint by Hao Zhang"
-            width={1600}
-            height={900}
-            className="h-auto w-full object-contain"
-            priority
-          />
+          <span className="font-semibold text-[#123E63]">
+            Publication
+          </span>
+
+          <span aria-hidden="true" className="text-slate-400">
+            ·
+          </span>
+
+          <time dateTime="2026-10" className="text-slate-500">
+            October 2026
+          </time>
+
         </div>
 
-        <div className="max-w-3xl space-y-6 text-lg leading-8 text-zinc-700">
-          <p>
-            A new Viewpoint by Hao Zhang, Founder and Director
-            of Technology at OneStep Technologies, has been
-            published in ACS ES&T Water as part of the
-            cross-journal Special Issue, "Circular Water
-            Economy," spanning six ACS journals.
-          </p>
+        <h1 className="mt-4 text-4xl font-semibold leading-tight tracking-tight text-[#123E63] md:text-5xl">
+          New Viewpoint Published in ACS ES&amp;T Water
+        </h1>
 
-          <p>
-            The article explores why online free chlorine
-            monitoring should be viewed not only as an
-            analytical measurement, but also as part of
-            the data infrastructure of modern water systems.
-          </p>
+      </header>
 
-          <p>
-            As water systems become increasingly digital
-            and automated, the focus extends beyond
-            measurement frequency to producing trustworthy,
-            decision-ready data that support treatment
-            verification and operational decisions.
-          </p>
+      {/* News content */}
 
-          <p>
-            The Viewpoint highlights analytical validity,
-            field reliability, and data continuity as
-            connected requirements for the next generation
-            of online chlorine monitoring.
-          </p>
+      <div className="mt-8 max-w-3xl space-y-5 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
 
-          <p>
-            This perspective is particularly relevant
-            to water reuse and decentralized treatment,
-            with broader relevance to advanced water
-            treatment and desalination.
-          </p>
-        </div>
+        <p>
+          When an analyzer reports a drop in free chlorine, how can operators
+          tell whether water conditions have changed or the instrument needs
+          attention?
+        </p>
 
-        <div className="border-t border-zinc-200 pt-8">
-          <p className="mb-4 text-sm text-zinc-500">
-            Published in ACS ES&T Water
-          </p>
+        <p>
+          A Viewpoint in <em>ACS ES&amp;T Water</em> makes the case for treating
+          online free chlorine monitoring as part of the data infrastructure
+          of circular water systems.
+        </p>
+
+        <p>
+          In a water reuse system, continuous monitoring can reveal changes
+          in chlorine levels between scheduled checks. Information about
+          sample flow, signal quality, and instrument drift can help operators
+          decide whether to investigate the treatment process, inspect the
+          analyzer, or both.
+        </p>
+
+        <p>
+          The Viewpoint was published as part of the{" "}
+          <em>Circular Water Economy</em> special issue.
+        </p>
+
+      </div>
+
+      {/* Publication card */}
+
+      <section
+        aria-labelledby="paper-title"
+        className="mt-10 rounded-xl border border-[#DCE5ED] bg-white p-6 md:p-8"
+      >
+
+        <p className="text-sm font-semibold text-[#123E63]">
+          ACS ES&amp;T Water · Viewpoint
+        </p>
+
+        <h2
+          id="paper-title"
+          className="mt-4 text-xl font-semibold leading-snug tracking-tight text-[#123E63] md:text-2xl"
+        >
+          Free Chlorine Monitoring as Water Data Infrastructure for Circular
+          Water Systems
+        </h2>
+
+        <p className="mt-4 break-words text-sm leading-6 text-slate-500">
+          DOI: 10.1021/acsestwater.6c00844
+        </p>
+
+        <div className="mt-6 border-t border-[#DCE5ED] pt-5">
 
           <a
-            href="https://doi.org/10.1021/acsestwater.6c00844"
+            href={articleUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full bg-zinc-950 px-6 py-3 text-sm font-medium text-white transition hover:bg-zinc-700"
+            className={linkStyle}
           >
-            Read Publication on ACS ↗
+            Read the full Viewpoint in ACS ES&amp;T Water
+            <span aria-hidden="true">↗</span>
           </a>
+
         </div>
-      </article>
-    </div>
+
+      </section>
+
+    </article>
   );
 }
